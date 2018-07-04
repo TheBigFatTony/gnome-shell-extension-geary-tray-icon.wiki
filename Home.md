@@ -4,5 +4,6 @@ This gnome shell extension will simply put a geary icon on your top panel and wh
 
 **How to install**
 
-Copy the two files to `~/.local/share/gnome-shell/extensions/geary-tray-icon@TheBigFatTony.github.com`
+Copy the two files to: `~/.local/share/gnome-shell/extensions/geary-tray-icon@TheBigFatTony.github.com`
+
 Enable the extension using gnome-tweaks or [extensions.gnome.org/local](http://extensions.gnome.org/local/).
